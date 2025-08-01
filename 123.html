@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Page Title</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" type="text/css" media="screen" href="main.css" />
+    <script src="main.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1>YPの枪械改装管理系统
+      </h1>
+
+      <div class="input-section">
+        <h2>添加新改装代码</h2>
+        <form id="gunForm">
+          <div>
+            <label for="gunName">枪械名称:</label>
+            <select id="gunName" required>
+              <option value="">-- 请选择枪械 --</option>
+              <option value="725双管霰弹枪">725双管霰弹枪</option>
+              <option value="Vector冲锋枪">Vector冲锋枪</option>
+              <option value="MP7冲锋枪">MP7冲锋枪</option>
+              <option value="P90冲锋枪">P90冲锋枪</option>
+              <option value="QCQ171冲锋枪">QCQ171冲锋枪</option>
+              <option value="AS Val突击步枪">AS Val突击步枪</option>
+              <option value="SR-3M紧凑突击步枪">SR-3M紧凑突击步枪</option>
+              <option value="G18">G18</option>
+              <option value="M14射手步枪">M14射手步枪</option>
+              <option value="ASh-12战斗步枪">ASh-12战斗步枪</option>
+              <option value="勇士冲锋枪">勇士冲锋枪</option>
+              <option value="S12K霰弹枪">S12K霰弹枪</option>
+              <option value="K416突击步枪">K416突击步枪</option>
+              <option value="K437突击步枪">K437突击步枪</option>
+              <option value="M7战斗步枪">M7战斗步枪</option>
+              <option value="MP5冲锋枪">MP5冲锋枪</option>
+              <option value="M4A1突击步枪">M4A1突击步枪</option>
+              <option value="腾龙突击步枪">腾龙突击步枪</option>
+              <option value="M1014霰弹枪">M1014霰弹枪</option>
+              <option value="AKM突击步枪">AKM突击步枪</option>
+              <option value="SKS射手步枪">SKS射手步枪</option>
+              <option value="AUG突击步枪">AUG突击步枪</option>
+              <option value="M16A4突击步枪">M16A4突击步枪</option>
+              <option value="93R">93R</option>
+              <option value="SCAR-H战斗步枪">SCAR-H战斗步枪</option>
+              <option value="SG552突击步枪">SG552突击步枪</option>
+              <option value="野牛冲锋枪">野牛冲锋枪</option>
+              <option value="KC17突击步枪">KC17突击步枪</option>
+              <option value="AK-12突击步枪">AK-12突击步枪</option>
+              <option value="PTR-32突击步枪">PTR-32突击步枪</option>
+              <option value="G3战斗步枪">G3战斗步枪</option>
+              <option value="SMG-45冲锋枪">SMG-45冲锋枪</option>
+              <option value="QBZ95-1突击步枪">QBZ95-1突击步枪</option>
+              <option value="Mini-14射手步枪">Mini-14射手步枪</option>
+              <option value="SR-25射手步枪">SR-25射手步枪</option>
+              <option value="PKM通用机枪">PKM通用机枪</option>
+              <option value="AKS-74U突击步枪">AKS-74U突击步枪</option>
+              <option value="CAR-15突击步枪">CAR-15突击步枪</option>
+              <option value="复合弓">复合弓</option>
+              <option value="VSS射手步枪">VSS射手步枪</option>
+              <option value="SVD狙击步枪">SVD狙击步枪</option>
+              <option value="PSG-1射手步枪">PSG-1射手步枪</option>
+              <option value="QJB201轻机枪">QJB201轻机枪</option>
+              <option value="M250通用机枪">M250通用机枪</option>
+              <option value="M249轻机枪">M249轻机枪</option>
+              <option value="M1911">M1911</option>
+              <option value="SR9射手步枪">SR9射手步枪</option>
+              <option value="UZI冲锋枪">UZI冲锋枪</option>
+              <option value="QSZ92G">QSZ92G</option>
+              <option value="G17">G17</option>
+              <option value="沙漠之鹰">沙漠之鹰</option>
+              <option value="M870霰弹枪">M870霰弹枪</option>
+              <option value=".357左轮">.357左轮</option>
+              <option value="AWM狙击步枪">AWM狙击步枪</option>
+              <option value="R93狙击步枪">R93狙击步枪</option>
+              <option value="M700狙击步枪">M700狙击步枪</option>
+              <option value="SV-98狙击步枪">SV-98狙击步枪</option>
+            </select>
+          </div>
+          <div>
+            <label for="gunCode">改装代码:</label>
+            <input type="text" id="gunCode" required />
+          </div>
+          <div>
+            <label for="gunNote">改装类型:</label>
+            <select id="gunNote">
+              <option value="满改">满改</option>
+              <option value="半改">半改</option>
+              <option value="丐版">丐版</option>
+              <option value="自定义">自定义</option>
+            </select>
+            <input
+              type="text"
+              id="customNote"
+              placeholder="自定义备注"
+              style="display: none; margin-top: 0.5rem"
+            />
+          </div>
+          <button type="submit">添加</button>
+        </form>
+      </div>
+
+      <div class="display-section">
+        <h2>已记录的改装代码</h2>
+        <div class="filter-section">
+          <label for="filterGun">筛选枪械:</label>
+          <input type="text" id="filterGun" placeholder="输入枪械名称筛选" />
+        </div>
+        <table id="gunTable">
+          <thead>
+            <tr>
+              <th>枪械名称</th>
+              <th>改装代码</th>
+              <th>改装类型</th>
+              <th>操作</th>
+              <th>复制</th>
+            </tr>
+          </thead>
+          <tbody id="gunTableBody">
+            <!-- 数据将通过JavaScript动态填充 -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="bilibili-link">
+      <a href="https://space.bilibili.com/3493128122141274?spm_id_from=333.1007.0.0" target="_blank">
+        <span>访问我的B站主页</span>
+      </a>
+    </div>
+  </body>
+</html>
